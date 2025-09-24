@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="row justify-content-center">
+  <div class="col-lg-7 col-xl-6">
+    <div class="card shadow-sm">
+      <div class="card-body p-4">
+        <h1 class="h4 mb-3">{{ 'Edit book' if mode=='edit' else 'Add book' }}</h1>
+        <form method="post">
+          <div class="row g-3">
+            <div class="col-md-6">
+              <label class="form-label">Title</label>
+              <input name="title" value="{{ data.title or '' }}" class="form-control" required>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label">Author</label>
+              <input name="author" value="{{ data.author or '' }}" class="form-control" required>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label">Genre</label>
+              <input name="genre" value="{{ data.genre or '' }}" class="form-control">
+            </div>
+            <div class="col-md-3">
+              <label class="form-label">Year</label>
+              <input name="year" value="{{ data.year or '' }}" class="form-control" type="number">
+            </div>
+            <div class="col-md-3">
+              <label class="form-label">Total</label>
+              <input name="total" value="{{ data.total or 1 }}" class="form-control" type="number" min="1">
+            </div>
+            <div class="col-12">
+              <label class="form-label">ISBN</label>
+              <input name="isbn" value="{{ data.isbn or '' }}" class="form-control">
+            </div>
+          </div>
+          <div class="d-flex gap-2 mt-4">
+            <button class="btn btn-primary">{{ 'Save changes' if mode=='edit' else 'Add' }}</button>
+            <a class="btn btn-outline-secondary" href="{{ url_for('books') }}">Cancel</a>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}

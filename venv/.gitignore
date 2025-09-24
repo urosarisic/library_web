@@ -1,0 +1,13 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+
+# Editor settings
+.vscode/
+.idea/
+
+# Local DB file (svako pravi svoj)
+library.db

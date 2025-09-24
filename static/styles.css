@@ -1,0 +1,4 @@
+/* Tiny polish */
+.table td, .table th { vertical-align: middle; }
+.toast { opacity: .98; border-radius: .75rem; }
+.btn-group form { display: inline-block; }
