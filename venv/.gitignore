@@ -1,6 +1,8 @@
 # Python cache
 __pycache__/
-*.pyc
+*.py[cod]
+*.pyo
+*.pyd
 
 # Virtual environment
 venv/
@@ -9,5 +11,16 @@ venv/
 .vscode/
 .idea/
 
-# Local DB file (svako pravi svoj)
+# Lokalna baza i ostale db
 library.db
+*.sqlite3
+*.db
+
+# OS sitnice
+.DS_Store
+Thumbs.db
+
+# Env fajlovi
+.env
+.flaskenv
+*.env
